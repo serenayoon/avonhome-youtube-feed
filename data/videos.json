@@ -40,6 +40,17 @@
   ],
   "shorts": [
     {
+      "id": "gjHZ2zw2qcc",
+      "type": "short",
+      "title": "남편이랑 한 판 할 뻔했던 이유",
+      "titleRaw": "남편이랑 한 판 할 뻔했던 이유 #탄소사매트",
+      "url": "https://www.youtube.com/shorts/gjHZ2zw2qcc",
+      "published": "2026-11-29T08:31:00+00:00",
+      "origin": "rss",
+      "thumb": "data/thumbs/gjHZ2zw2qcc.webp",
+      "thumbRemote": "https://i.ytimg.com/vi/gjHZ2zw2qcc/maxresdefault.jpg"
+    },
+    {
       "id": "jmYOgNJ0rpk",
       "type": "short",
       "title": "옷장 속 잔잔바리 이것만 잡아도 정리 끝",
@@ -60,18 +71,7 @@
       "origin": "rss",
       "thumb": "data/thumbs/Od-2aLmIqes.webp",
       "thumbRemote": "https://i.ytimg.com/vi/Od-2aLmIqes/maxresdefault.jpg"
-    },
-    {
-      "id": "cK2Q6WUL6Ss",
-      "type": "short",
-      "title": "청소기 살 때 저는 무조건 이걸 봐요",
-      "titleRaw": "청소기 살 때 저는 무조건 이걸 봐요",
-      "url": "https://www.youtube.com/shorts/cK2Q6WUL6Ss",
-      "published": "2026-11-09T00:43:16+00:00",
-      "origin": "rss",
-      "thumb": "data/thumbs/cK2Q6WUL6Ss.webp",
-      "thumbRemote": "https://i.ytimg.com/vi/cK2Q6WUL6Ss/maxresdefault.jpg"
     }
   ],
-  "generatedAt": "2026-11-26T18:33:20+09:00"
+  "generatedAt": "2026-11-29T19:28:15+09:00"
 }
