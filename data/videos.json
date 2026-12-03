@@ -5,6 +5,17 @@
   "source": "rss",
   "long": [
     {
+      "id": "VtcM-q6ZyIg",
+      "type": "long",
+      "title": "침실에서 덜어 낸 물건 5가지｜미니멀 침실 정리",
+      "titleRaw": "침실에서 덜어 낸 물건 5가지｜미니멀 침실 정리",
+      "url": "https://www.youtube.com/watch?v=VtcM-q6ZyIg",
+      "published": "2026-12-03T09:47:47+00:00",
+      "origin": "rss",
+      "thumb": "data/thumbs/VtcM-q6ZyIg.webp",
+      "thumbRemote": "https://i.ytimg.com/vi/VtcM-q6ZyIg/hq720.jpg"
+    },
+    {
       "id": "Z0KPOzgilGg",
       "type": "long",
       "title": "주말에 쉬어도 개운한 집의 '청소 비밀' | 40대 부부 겨울맞이 대청소 · 거실 정리 브이로그🧹",
@@ -25,17 +36,6 @@
       "origin": "rss",
       "thumb": "data/thumbs/tCk8HK50G50.webp",
       "thumbRemote": "https://i.ytimg.com/vi/tCk8HK50G50/hq720.jpg"
-    },
-    {
-      "id": "r6Mq4ql7DHw",
-      "type": "long",
-      "title": "청소를 덜 미루는 법｜무선청소기를 고를 때 꼭 보는 4가지",
-      "titleRaw": "청소를 덜 미루는 법｜무선청소기를 고를 때 꼭 보는 4가지 #모온오비큠 #무선청소기",
-      "url": "https://www.youtube.com/watch?v=r6Mq4ql7DHw",
-      "published": "2026-11-10T10:34:31+00:00",
-      "origin": "rss",
-      "thumb": "data/thumbs/r6Mq4ql7DHw.webp",
-      "thumbRemote": "https://i.ytimg.com/vi/r6Mq4ql7DHw/hq720.jpg"
     }
   ],
   "shorts": [
@@ -73,5 +73,5 @@
       "thumbRemote": "https://i.ytimg.com/vi/Od-2aLmIqes/maxresdefault.jpg"
     }
   ],
-  "generatedAt": "2026-11-29T19:28:15+09:00"
+  "generatedAt": "2026-12-04T03:13:54+09:00"
 }
