@@ -40,6 +40,17 @@
   ],
   "shorts": [
     {
+      "id": "sKlMwv4w31w",
+      "type": "short",
+      "title": "다들 미쳤냐고 했어요 ㅠㅠ",
+      "titleRaw": "다들 미쳤냐고 했어요 ㅠㅠ #온열매트",
+      "url": "https://www.youtube.com/shorts/sKlMwv4w31w",
+      "published": "2026-12-06T09:19:10+00:00",
+      "origin": "rss",
+      "thumb": "data/thumbs/sKlMwv4w31w.webp",
+      "thumbRemote": "https://i.ytimg.com/vi/sKlMwv4w31w/maxresdefault.jpg"
+    },
+    {
       "id": "gjHZ2zw2qcc",
       "type": "short",
       "title": "남편이랑 한 판 할 뻔했던 이유",
@@ -60,18 +71,7 @@
       "origin": "rss",
       "thumb": "data/thumbs/jmYOgNJ0rpk.webp",
       "thumbRemote": "https://i.ytimg.com/vi/jmYOgNJ0rpk/maxresdefault.jpg"
-    },
-    {
-      "id": "Od-2aLmIqes",
-      "type": "short",
-      "title": "초6 아이방 공부템 Best 10 📚",
-      "titleRaw": "초6 아이방 공부템 Best 10 📚",
-      "url": "https://www.youtube.com/shorts/Od-2aLmIqes",
-      "published": "2026-11-11T09:50:07+00:00",
-      "origin": "rss",
-      "thumb": "data/thumbs/Od-2aLmIqes.webp",
-      "thumbRemote": "https://i.ytimg.com/vi/Od-2aLmIqes/maxresdefault.jpg"
     }
   ],
-  "generatedAt": "2026-12-04T03:13:54+09:00"
+  "generatedAt": "2026-12-06T19:26:17+09:00"
 }
