@@ -40,6 +40,17 @@
   ],
   "shorts": [
     {
+      "id": "D5rp85nbOL8",
+      "type": "short",
+      "title": "2026 연말결산 올해 잘 산 청소정리템 3",
+      "titleRaw": "2026 연말결산 올해 잘 산 청소정리템 3 #살림템 #청소템",
+      "url": "https://www.youtube.com/shorts/D5rp85nbOL8",
+      "published": "2026-12-12T08:40:34+00:00",
+      "origin": "rss",
+      "thumb": "data/thumbs/D5rp85nbOL8.webp",
+      "thumbRemote": "https://i.ytimg.com/vi/D5rp85nbOL8/maxresdefault.jpg"
+    },
+    {
       "id": "sKlMwv4w31w",
       "type": "short",
       "title": "다들 미쳤냐고 했어요 ㅠㅠ",
@@ -60,18 +71,7 @@
       "origin": "rss",
       "thumb": "data/thumbs/gjHZ2zw2qcc.webp",
       "thumbRemote": "https://i.ytimg.com/vi/gjHZ2zw2qcc/maxresdefault.jpg"
-    },
-    {
-      "id": "jmYOgNJ0rpk",
-      "type": "short",
-      "title": "옷장 속 잔잔바리 이것만 잡아도 정리 끝",
-      "titleRaw": "옷장 속 잔잔바리 이것만 잡아도 정리 끝",
-      "url": "https://www.youtube.com/shorts/jmYOgNJ0rpk",
-      "published": "2026-11-26T09:09:16+00:00",
-      "origin": "rss",
-      "thumb": "data/thumbs/jmYOgNJ0rpk.webp",
-      "thumbRemote": "https://i.ytimg.com/vi/jmYOgNJ0rpk/maxresdefault.jpg"
     }
   ],
-  "generatedAt": "2026-12-06T19:26:17+09:00"
+  "generatedAt": "2026-12-13T04:42:18+09:00"
 }
