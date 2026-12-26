@@ -1,22 +1,22 @@
 {
   "lastChangeAt": "2026-12-13T04:42:18+09:00",
-  "lastCheckedAt": "2026-12-26T04:52:16+09:00",
-  "lastErrorAt": "2026-12-25T15:08:00+09:00",
-  "consecutiveFailures": 0,
+  "lastCheckedAt": "2026-12-26T14:57:51+09:00",
+  "lastErrorAt": "2026-12-26T14:57:51+09:00",
+  "consecutiveFailures": 1,
   "heartbeat": "2026-12-26",
-  "dataOk": true,
-  "lastSource": "rss",
+  "dataOk": false,
+  "lastSource": "kept",
   "api": {
-    "at": "2026-12-26T04:52:16+09:00",
+    "at": "2026-12-26T14:57:51+09:00",
     "ok": false,
     "error": "YT_API_KEY not set",
     "calls": 0
   },
   "rss": {
-    "at": "2026-12-26T04:52:16+09:00",
+    "at": "2026-12-26T14:57:51+09:00",
     "attempted": true,
-    "ok": true,
-    "error": null
+    "ok": false,
+    "error": "RSS HTTP 503 (after 3 attempts)"
   },
   "lastSuccessAt": "2026-12-26T04:52:16+09:00"
 }
